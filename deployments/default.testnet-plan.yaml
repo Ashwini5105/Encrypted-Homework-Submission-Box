@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: Encrypted-Homework-Submission-Box
+            expected-sender: ST38YV5JTM2J1KYZHF3EXKN9VDZA36ST2VT4HXVWZ
+            cost: 9690
+            path: "contracts\\Encrypted-Homework-Submission-Box.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
